@@ -29,7 +29,7 @@ internal class RuntimeGraphicsInfoInternal
 public class RuntimeGraphicsInfo
 {
     /// <summary> Returns the dedicated video memory, or -1 if it can't be determined. </summary>
-    public static ulong GetDedicatedVideoMemory() => RuntimeGraphicsInfoInternal.GetDedicatedSystemMemory();
+    public static ulong GetDedicatedVideoMemory() => RuntimeGraphicsInfoInternal.GetDedicatedVideoMemory();
 
     /// <summary> Returns the dedicated system memory, or -1 if it can't be determined. </summary>
     public static ulong GetDedicatedSystemMemory() => RuntimeGraphicsInfoInternal.GetDedicatedSystemMemory();
